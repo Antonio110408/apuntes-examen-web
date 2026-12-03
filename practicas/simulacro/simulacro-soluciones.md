@@ -1,6 +1,6 @@
 # Soluciones del simulacro
 
-[Volver a los enunciados](simulacro.md) · [Volver al índice](README.md)
+[Volver a los enunciados](simulacro.md) · [Volver al índice](../../README.md)
 
 La **tarea 1** está resuelta paso a paso en [Crear una tienda a partir del enunciado](simulacro-guiado.md). Aquí tienes las otras tres. Si te atascas, mira primero solo el apartado que necesitas y vuelve a tu código.
 
@@ -146,8 +146,8 @@ Cambia estas tres líneas en **tu copia de `corregir-ficha.html`**. Los demás a
 
 | Fallo | Antes | Después |
 |---|---|---|
-| El CSS no carga | `href="practicas.css"` | `href="practica.css"` |
-| La foto no aparece | `src="gorras.png"` | `src="gorra.png"` |
+| El CSS no carga | `href="../ejemplo/practicas.css"` | `href="../ejemplo/practica.css"` |
+| La foto no aparece | `src="../ejemplo/gorras.png"` | `src="../ejemplo/gorra.png"` |
 | «Ver precio» no llega al apartado | `href="#precios"` | `href="#precio"` |
 
 En los dos nombres de archivo sobra una `s`. En el último caso, `#precio` indica el ID `precio` del propio HTML. Guarda después de cada cambio y recarga. Debes ver el fondo y la cabecera con color, la imagen y el salto al apartado de precio.

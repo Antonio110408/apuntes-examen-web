@@ -1,6 +1,6 @@
 # Recetas de clase
 
-[Volver al índice](README.md) · [Encontrar el archivo original del profe](material-profe.md)
+[Volver al índice](../README.md) · [Encontrar el archivo original del profe](material-profe.md)
 
 Los ejemplos de esta guía son cortos para escribirlos a mano. Los bloques HTML van normalmente en el `body` y los bloques CSS en la hoja que has enlazado desde el `head`. [Plantilla completa](crear.md#plantilla-html)
 

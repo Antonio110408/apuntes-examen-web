@@ -1,6 +1,6 @@
 # Tu primera web, paso a paso
 
-[Volver al índice](README.md) · [HTML desde cero](html-explicado.md) · [Qué hace cada cosa en CSS](css-explicado.md) · [Cómo corregir una web](corregir.md)
+[Volver al índice](../README.md) · [HTML desde cero](html-explicado.md) · [Qué hace cada cosa en CSS](css-explicado.md) · [Cómo corregir una web](corregir.md)
 
 Vas a crear una tienda pequeña como la de tu ejercicio de posicionamiento. Cuando termines tendrás un menú, un título, un botón, tres recuadros y un footer. Puedes hacer todo con VS Code y el navegador, sin internet.
 
@@ -168,11 +168,11 @@ Añade estas reglas **debajo** del CSS anterior. La clase del HTML y el nombre d
 | Un botón que cambia de color o una animación | [Estados y animaciones](css-explicado.md#estados-y-animaciones) |
 | Un formulario, una tabla o una pestaña interactiva | [Recetas de clase](recetas.md) |
 
-Para comparar con una solución terminada, abre `practica.html` en el navegador y `practica.css` en VS Code. El CSS está comentado. La práctica usa su propia hoja `practica.css`. En el ejercicio que acabas de hacer, el nombre es `estilos.css`.
+Para comparar con una solución terminada, abre `practicas → ejemplo` y abre `practica.html` en el navegador y `practica.css` en VS Code. El CSS está comentado. La práctica usa su propia hoja `practica.css`. En el ejercicio que acabas de hacer, el nombre es `estilos.css`.
 
 ## Practica con un enunciado
 
-Cuando acabes esta primera web, sigue [la tienda guiada](simulacro-guiado.md). Verás cómo pasar de lo que pide el enunciado a los archivos, al código y a las comprobaciones. Luego prueba [las cuatro tareas del simulacro](simulacro.md).
+Cuando acabes esta primera web, sigue [la tienda guiada](../practicas/simulacro/simulacro-guiado.md). Verás cómo pasar de lo que pide el enunciado a los archivos, al código y a las comprobaciones. Luego prueba [las cuatro tareas del simulacro](../practicas/simulacro/simulacro.md).
 
 ## Pruebas cortas para repasar
 

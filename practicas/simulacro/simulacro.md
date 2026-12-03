@@ -1,6 +1,6 @@
 # Simulacro de examen
 
-[Volver al índice](README.md) · [Guía para empezar desde cero](desde-cero.md)
+[Volver al índice](../../README.md) · [Guía para empezar desde cero](../../apuntes/desde-cero.md)
 
 Tienes dos webs para crear y dos para arreglar. La primera es guiada. Puedes hacer las cuatro sin internet. Abre tus carpetas en VS Code, guarda con **Ctrl + S** y recarga el navegador con **Ctrl + R**. Puedes consultar los apuntes cuando te atasques.
 
@@ -27,21 +27,21 @@ Crea una carpeta nueva y una página llamada `index.html` para anunciar un talle
 
 Antes de escribir, apunta el nombre de los archivos y dibuja cuatro bloques: cabecera, presentación, actividades e inscripción. Añade el pie al final. Para comprobar el formulario, pulsa «Apuntarme» con los campos vacíos. El navegador debe pedir que los rellenes. Para esta práctica no necesitas guardar ni enviar datos a un servidor.
 
-**Si te atascas:** [Plantilla HTML](html-explicado.md#plantilla-para-copiar) · [Recuadros](crear.md#recuadros) · [Columnas para móvil](css-explicado.md#responsive) · [Formulario](crear.md#formularios). [Ver solución cuando lo hayas probado](simulacro-soluciones.md#tarea-2-taller).
+**Si te atascas:** [Plantilla HTML](../../apuntes/html-explicado.md#plantilla-para-copiar) · [Recuadros](../../apuntes/crear.md#recuadros) · [Columnas para móvil](../../apuntes/css-explicado.md#responsive) · [Formulario](../../apuntes/crear.md#formularios). [Ver solución cuando lo hayas probado](simulacro-soluciones.md#tarea-2-taller).
 
 ## Tarea 3. Corregir una ficha
 
-Copia `corregir-ficha.html`, `practica.css` y `gorra.png` a una carpeta de práctica. Abre **la copia** de `corregir-ficha.html` en el navegador. Hay tres fallos preparados:
+Copia la carpeta **`practicas`** completa fuera del repositorio. Dentro de esa copia, abre `simulacro → corregir-ficha.html` en el navegador. Hay tres fallos preparados:
 
 - La página debería cargar la hoja de estilos.
 - Debería verse la foto de la gorra.
 - Al pulsar «Ver precio», la página debería saltar al título «Precio y disponibilidad». Usa la ventana estrecha si todo cabe en pantalla. El final de la dirección debería mostrar `#precio`.
 
-**Pista:** compara el nombre de cada archivo con el que está escrito en el HTML. Para el salto, compara `href` con `id`. Cambia una cosa cada vez. [Ver solución cuando lo hayas probado](simulacro-soluciones.md#tarea-3-ficha).
+**Pista:** las rutas empiezan por `../ejemplo/` porque el CSS y la foto están en la carpeta vecina `ejemplo`. Compara el nombre de cada archivo con el que está escrito en el HTML. Para el salto, compara `href` con `id`. Cambia una cosa cada vez. [Ver solución cuando lo hayas probado](simulacro-soluciones.md#tarea-3-ficha).
 
 ## Tarea 4. Corregir un catálogo
 
-Copia `corregir-catalogo.html` y `corregir-catalogo.css` a una carpeta de práctica y abre la copia del HTML. Esta vez el CSS sí se carga. Arregla estos tres problemas:
+En la copia de `practicas`, entra en `simulacro` y abre `corregir-catalogo.html` en el navegador. Ahí mismo está `corregir-catalogo.css`. Esta vez el CSS sí se carga. Arregla estos tres problemas:
 
 - La cabecera debe quedar arriba al hacer scroll sin tapar el título al abrir la página.
 - En una pantalla de unos **375 px**, las tarjetas deben estar una debajo de otra y no debe aparecer desplazamiento horizontal. Desde **768 px** deben formarse tres columnas.

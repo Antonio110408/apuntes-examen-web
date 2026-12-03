@@ -1,6 +1,6 @@
 # HTML desde cero
 
-[Volver al índice](README.md) · [Hacer una web paso a paso](desde-cero.md) · [CSS explicado](css-explicado.md)
+[Volver al índice](../README.md) · [Hacer una web paso a paso](desde-cero.md) · [CSS explicado](css-explicado.md)
 
 | Quiero saber… | Ir a… |
 |---|---|
@@ -95,7 +95,7 @@ Pega estos bloques dentro del `body`. Cambia el texto por lo que diga el enuncia
 
 ## Poner una imagen
 
-1. Guarda una foto en la carpeta de la web. En la práctica ya tienes `gorra.png` junto a `practica.html`.
+1. Guarda una foto en la carpeta de la web. En `practicas → ejemplo` ya tienes `gorra.png` junto a `practica.html`.
 2. Dentro del `body`, escribe la etiqueta donde quieras que salga la foto.
 3. Cambia la ruta y la descripción por las de tu imagen.
 
@@ -201,7 +201,7 @@ mi-web/
 | «Colorea solo una palabra» | Envuelve esa palabra en `<span class="destacado">…</span>` y ponle color con CSS. |
 | «Un pie de página» | `<footer>…</footer>` después de `main`. |
 
-Mira estas partes dentro de [la web de práctica](practica.html), o abre el archivo como texto en VS Code para leer su código.
+Mira estas partes dentro de [la web de práctica](../practicas/ejemplo/practica.html), o abre el archivo como texto en VS Code para leer su código.
 
 ## Otros bloques de HTML
 

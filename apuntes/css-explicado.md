@@ -1,6 +1,6 @@
 # CSS explicado desde cero
 
-[Volver al índice](README.md) · [Hacer una web paso a paso](desde-cero.md)
+[Volver al índice](../README.md) · [Hacer una web paso a paso](desde-cero.md)
 
 Si acabas de empezar, lee **Reglas** y **Tamaño y espacio** primero. Para buscar durante el examen, pulsa **Ctrl + F** y escribe lo que quieres hacer, como «borde», «centrar» o «esquina».
 

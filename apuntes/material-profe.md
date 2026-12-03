@@ -1,6 +1,6 @@
 # Índice del material web del profesor
 
-[Volver al índice](README.md)
+[Volver al índice](../README.md)
 
 Los nombres de los temas y ejemplos se mantienen en catalán para que puedas buscar las mismas palabras en clase. Debajo tienes el nombre de cada archivo de clase y qué demuestra cada ejemplo. Para aprender y practicar sin conexión, abre [Tu primera web](desde-cero.md), [CSS explicado](css-explicado.md) o [Recetas de clase](recetas.md).
 

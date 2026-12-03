@@ -1,6 +1,6 @@
 # Corregir una web
 
-[Volver al índice](README.md)
+[Volver al índice](../README.md)
 
 Abre la página y reproduce el fallo. Con **F12 → Elementos**, selecciona el elemento y mira **Estilos** para ver qué reglas se aplican o aparecen tachadas. En **Red**, recarga para comprobar si llegan el CSS y las imágenes. Cambia una cosa cada vez, guarda y verifica en escritorio y móvil.
 

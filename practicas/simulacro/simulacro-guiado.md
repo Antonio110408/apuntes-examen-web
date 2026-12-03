@@ -1,10 +1,10 @@
 # Crear una tienda a partir del enunciado
 
-[Volver al simulacro](simulacro.md) · [Volver al índice](README.md)
+[Volver al simulacro](simulacro.md) · [Volver al índice](../../README.md)
 
 > Crea una tienda con cabecera, menú y pie de página. Añade tres productos en recuadros. La gorra debe llevar una foto y un enlace a su ficha. En móvil debe verse un producto por fila. A partir de 768 px deben verse tres.
 
-Haz esta práctica en una carpeta nueva llamada `tienda-examen`. Abre la carpeta en VS Code. Al final podrás comparar con [la tienda de ejemplo](practica.html).
+Haz esta práctica en una carpeta nueva llamada `tienda-examen`. Abre la carpeta en VS Code. Al final podrás comparar con [la tienda de ejemplo](../ejemplo/practica.html).
 
 ## 1. Decide qué archivos necesitas
 
@@ -18,11 +18,11 @@ tienda-examen/
 └── gorra.png
 ```
 
-Crea los archivos de texto desde el explorador de VS Code. Copia `gorra.png` desde la carpeta de apuntes a `tienda-examen`.
+Crea los archivos de texto desde el explorador de VS Code. Copia `gorra.png` desde `practicas → ejemplo` a `tienda-examen`.
 
 ## 2. Pon el principio de cada página
 
-Copia la [plantilla HTML](html-explicado.md#plantilla-para-copiar) en **los dos** archivos HTML. Mantén `href="estilos.css"` en ambos. En `index.html` pon `<title>Mi tienda</title>`. En `ficha.html` pon `<title>Ficha de la gorra</title>`.
+Copia la [plantilla HTML](../../apuntes/html-explicado.md#plantilla-para-copiar) en **los dos** archivos HTML. Mantén `href="estilos.css"` en ambos. En `index.html` pon `<title>Mi tienda</title>`. En `ficha.html` pon `<title>Ficha de la gorra</title>`.
 
 Para comprobar la conexión, escribe `body { background-color: #edf2f7; }` en `estilos.css`. Guarda los tres archivos y abre `index.html` con doble clic desde Archivos. El fondo debe verse gris claro. Si sigue blanco, revisa el nombre del CSS antes de continuar.
 

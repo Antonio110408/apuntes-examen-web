@@ -1,6 +1,6 @@
 # Crear una web
 
-[Volver al índice](README.md)
+[Volver al índice](../README.md)
 
 ## Plantilla HTML
 
