@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tinta Viva | Taller de estampación</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a class="marca" href="index.html">Tinta Viva</a>
+      <nav class="menu" aria-label="Menú principal">
+        <a href="#taller">El taller</a>
+        <a href="#actividades">Actividades</a>
+        <a href="#reserva">Reserva</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <!-- Sección inicial: dos columnas en pantallas anchas. -->
+    <section class="hero" id="taller">
+      <div>
+        <h1>Tu primera gorra estampada</h1>
+        <p>En una tarde aprenderás a preparar tu diseño y estamparlo sobre tela. El taller incluye todos los materiales.</p>
+        <a class="boton" href="#reserva">Elegir un turno</a>
+      </div>
+      <figure class="foto">
+        <img src="gorra.png" alt="Gorra negra de tela con visera curva" width="480" height="480">
+        <figcaption>Gorra de algodón incluida en el taller.</figcaption>
+      </figure>
+    </section>
+
+    <!-- El contenedor actividades decide cómo se colocan las tarjetas. -->
+    <section class="bloque" id="actividades">
+      <h2>Qué vas a hacer</h2>
+      <div class="actividades">
+        <article class="tarjeta">
+          <h3>Prepara el diseño</h3>
+          <p>Elige una forma sencilla y crea una plantilla en papel.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Prueba la tinta</h3>
+          <p>Haz una prueba sobre tela antes de estampar la gorra.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Estampa tu gorra</h3>
+          <p>Coloca la plantilla, aplica la tinta y deja secar el dibujo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="bloque reserva" id="reserva">
+      <div>
+        <h2>Reserva de práctica</h2>
+        <p>Escoge un turno para probar el formulario. La confirmación se abre en una página local.</p>
+      </div>
+
+      <!-- GET abre una página de la misma carpeta. El único dato es el turno. -->
+      <form class="formulario" action="confirmacion.html" method="get">
+        <label for="turno">Turno</label>
+        <select id="turno" name="turno" required>
+          <option value="">Elige una opción</option>
+          <option value="manana">Sábado por la mañana</option>
+          <option value="tarde">Sábado por la tarde</option>
+        </select>
+        <button class="boton" type="submit">Confirmar turno</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor barra">
+      <p>Tinta Viva · Taller de estampación</p>
+      <a href="#taller">Volver arriba</a>
+    </div>
+  </footer>
+</body>
+</html>

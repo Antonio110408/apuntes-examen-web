@@ -3,7 +3,7 @@
 ## Tu carpeta de apuntes
 
 - **`apuntes`** contiene las guías de HTML, CSS y corrección.
-- **`practicas`** contiene el ejemplo terminado y el simulacro. Dentro verás la carpeta `ejemplo` y la carpeta `simulacro`.
+- **`practicas`** contiene el ejemplo terminado y el simulacro. Dentro verás `ejemplo`, `simulacro` y `web-completa`.
 
 ## Empieza aquí
 
@@ -14,6 +14,10 @@
 5. **Prueba la web terminada.** En Archivos, abre `practicas → ejemplo` y haz doble clic en `practica.html`. Busca la foto y pulsa **Ver la ficha de la gorra** para probar un enlace entre páginas. Abre `practica.css` en VS Code para leer los comentarios y cambiar los valores.
 
 Todo lo que enlaza este índice está en la carpeta de apuntes. Puedes leerlo y abrir la práctica sin Wi‑Fi.
+
+## Ver una web completa con el CSS explicado
+
+Abre [Tinta Viva y su guía de CSS](practicas/web-completa/css-explicado.md). Es una web terminada con cabecera, foto, tarjetas y formulario local. Cada línea del CSS está comentada y aparece **en negrita** en la guía. Para ver la web, abre `practicas → web-completa → index.html` desde Archivos.
 
 ## Practicar como en el examen
 
