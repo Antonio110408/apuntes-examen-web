@@ -1,6 +1,6 @@
 # Dudas del examen de ejemplo
 
-[Volver al ejemplo](README.md) · [Enunciado](enunciado.md) · [Solución completa](solucion.md) · [Puntuación](../../../apuntes/examen-rubrica.md#cómo-se-puntúa)
+[Volver al ejemplo](README.md) · [Enunciado](enunciado.md) · [Paso a paso](paso-a-paso.md) · [Solución completa](solucion.md) · [Puntuación](../../../apuntes/examen-rubrica.md#cómo-se-puntúa)
 
 Abre este archivo en VS Code y pulsa **Ctrl + F** para buscar palabras como `foto`, `768`, `flex-wrap`, `checked` o `animación`. Para cada duda tienes el **archivo que debes abrir**, **la línea que debes buscar** y **el resultado que deberías ver**. Estos apuntes y los archivos del ejemplo están disponibles sin Wi‑Fi.
 
