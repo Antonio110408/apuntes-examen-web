@@ -1,8 +1,17 @@
 # Apuntes para el examen de HTML y CSS
 
-## Ver todo el material web de clase
+## Empieza aquí
 
-- [Índice del profesor](material-profe.md) reúne los apuntes, enunciados y archivos de ejemplo del bloque `02-Web`.
+1. **[Tu primera web, paso a paso](desde-cero.md).** Crea los archivos, escribe HTML, enlaza el CSS y convierte unos párrafos en una tienda con menú, tarjetas y pie.
+2. **[CSS explicado desde cero](css-explicado.md).** Busca qué hace cada regla y dónde escribirla.
+3. **[Cómo arreglar una web](corregir.md#empieza-aquí).** Empieza por el fallo que ves en pantalla.
+4. **Prueba la web terminada.** Haz doble clic en `practica.html` desde Archivos. Abre `practica.css` en VS Code para leer los comentarios y cambiar los valores.
+
+Todo lo que enlaza este índice está en la carpeta de apuntes. Puedes leerlo y abrir la práctica sin Wi‑Fi.
+
+## Más material de clase
+
+- [Índice del profesor](material-profe.md) identifica los temas, enunciados y 54 ejemplos del bloque `02-Web`. La guía y las recetas explican las técnicas con código para practicar.
 - [Recetas de clase](recetas.md) amplía la guía con diseños, CSS avanzado, formularios, interactividad y HTML avanzado.
 - [Crear](crear.md) y [corregir](corregir.md) son la consulta rápida para el examen.
 
@@ -26,8 +35,8 @@ Para cada web nueva, lee primero el enunciado y marca las partes que pide. Empie
 
 ## Material de clase
 
-- Profesor, carpeta `02-Web`. HTML, CSS básico, posicionamiento, móviles, animaciones, formularios y enunciados de los ejercicios. [Repositorio del profesor](https://github.com/optimisme/DAM-LlenguatgeMarques/tree/main/02-Web)
-- Currículum, `DAM1N04-HTML`. Menú entre páginas, títulos, listas, fotos y selectores. [Repositorio del currículum](https://github.com/Antonio110408/DAM1N04-HTML)
+- Profesor, carpeta `02-Web`. HTML, CSS básico, posicionamiento, móviles, animaciones, formularios y enunciados de los ejercicios.
+- Currículum, `DAM1N04-HTML`. Menú entre páginas, títulos, listas, fotos y selectores.
 - Tienda, `DAM1M04-Exercici-Posicioo`. ZIP de clase con `index.html`, `productes.html`, `contacte.html` y `global.css`.
 - Strata, `DAM1M04_Exercici004`. ZIP de clase con `index.html`, `estil.css`, fuentes locales y los scripts del gráfico.
 
@@ -37,4 +46,4 @@ Los fragmentos son versiones reducidas o corregidas para poder reutilizarlas. Ab
 
 Los archivos `.md` son documentos de texto editables, igual que los apuntes del profe. Abre cualquiera desde el explorador del editor, escribe y guarda con **Ctrl + S**. Usa `##` para crear un apartado. Para pegar código, pon tres acentos graves seguidos de `html` o `css` en la primera línea y otros tres acentos graves en la última. Con **Ctrl + Shift + V** puedes alternar a una vista con formato.
 
-Para editar otros apartados sin mover este índice, crea un archivo `mis-apuntes.md` y añade aquí un enlace con `[Mis apuntes](mis-apuntes.md)`.
+Para editar otros apartados sin mover este índice, crea un archivo `mis-apuntes.md` y ábrelo desde el explorador de VS Code.

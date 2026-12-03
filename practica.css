@@ -1,0 +1,131 @@
+/* 1. Para todas las cajas de la página */
+* {
+  box-sizing: border-box; /* El ancho incluye el padding y el borde. */
+}
+
+body {
+  margin: 0; /* Quita el margen que pone el navegador. */
+  background-color: #edf2f7; /* Fondo de toda la página. */
+  color: #17243b; /* Color de texto que heredan los elementos. */
+  font-family: Arial, sans-serif; /* Usa Arial si está disponible. */
+  line-height: 1.5; /* Altura de cada línea del texto. */
+}
+
+/* 2. Cabecera y menú */
+.cabecera {
+  padding: 1rem; /* Espacio interior en los cuatro lados. */
+  background-color: #17243b;
+  color: white;
+}
+
+.menu {
+  display: flex; /* Los enlaces se colocan en una fila. */
+  flex-wrap: wrap; /* Si falta sitio, pasan a la línea siguiente. */
+  gap: 1rem; /* Espacio entre enlaces. */
+}
+
+.menu a {
+  color: inherit; /* Toma el color de texto del menú. */
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+  color: #a7ecff; /* Cambia al pasar el ratón o llegar con Tab. */
+}
+
+/* 3. Caja principal y presentación */
+.contenedor {
+  max-width: 62rem; /* Evita que el contenido se estire demasiado. */
+  margin: 0 auto; /* Cero arriba y abajo. Reparte el espacio a los lados. */
+  padding: 1rem;
+}
+
+.presentacion {
+  padding: 2rem 1rem; /* Dos valores: vertical y horizontal. */
+  background-color: white;
+  border-radius: 1rem; /* Redondea las esquinas. */
+  text-align: center; /* Centra el texto y el enlace. */
+}
+
+.presentacion h1 {
+  margin: 0; /* Elimina el margen que trae el título. */
+  font-size: 2rem; /* Tamaño relativo al de la raíz del documento. */
+}
+
+.boton {
+  display: inline-block; /* Sigue en línea, pero se comporta como caja. */
+  padding: .65rem 1rem;
+  background-color: #155e75;
+  color: white;
+  border-radius: .5rem;
+  text-decoration: none; /* Quita el subrayado del enlace. */
+  transition: background-color 200ms ease, transform 200ms ease;
+}
+
+.boton:hover,
+.boton:focus-visible {
+  background-color: #104457;
+  transform: translateY(-2px); /* Sube visualmente 2 píxeles. */
+}
+
+/* 4. Tarjetas. La cuadrícula está en el padre. */
+.productos {
+  display: grid;
+  grid-template-columns: 1fr; /* Una columna en móvil. */
+  gap: 1rem;
+}
+
+.tarjeta {
+  position: relative; /* La etiqueta se coloca respecto a esta tarjeta. */
+  padding: 2.25rem 1rem 1rem;
+  background-color: white;
+  border: 1px solid #cad5e2; /* Grosor, estilo y color. */
+  border-radius: .75rem;
+}
+
+.tarjeta h3,
+.tarjeta p {
+  margin: 0;
+}
+
+.etiqueta {
+  position: absolute; /* Sale del flujo normal. */
+  top: .55rem;
+  right: .65rem;
+  padding: .1rem .45rem;
+  border-radius: .35rem;
+  background-color: #d7eff3;
+  color: #164e63;
+  font-size: .85rem;
+}
+
+.pie {
+  padding: 1rem;
+  background-color: #17243b;
+  color: white;
+  text-align: center;
+}
+
+/* 5. A partir de este ancho, cambia solo lo que hace falta. */
+@media (min-width: 48rem) {
+  .cabecera {
+    display: flex; /* Nombre y nav comparten fila. */
+    justify-content: space-between; /* Uno a cada extremo. */
+    align-items: center; /* Alínea ambos en vertical. */
+  }
+
+  .productos {
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* Tres columnas iguales. */
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boton {
+    transition: none;
+  }
+
+  .boton:hover,
+  .boton:focus-visible {
+    transform: none;
+  }
+}

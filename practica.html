@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda de práctica</title>
+  <link rel="stylesheet" href="practica.css">
+</head>
+<body>
+  <!-- Cabecera común de la tienda -->
+  <header class="cabecera">
+    <strong>Tienda de práctica</strong>
+    <nav class="menu" aria-label="Menú principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <section class="presentacion" id="inicio">
+      <h1>Ropa para todos los días</h1>
+      <p>Una tienda sencilla para practicar HTML y CSS.</p>
+      <a class="boton" href="#productos">Ver productos</a>
+    </section>
+
+    <section id="productos">
+      <h2>Productos</h2>
+      <!-- El padre organiza las tarjetas. Cada article es una tarjeta. -->
+      <div class="productos">
+        <article class="tarjeta">
+          <span class="etiqueta">Nuevo</span>
+          <h3>Camiseta</h3>
+          <p>Algodón, 12 €.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Sudadera</h3>
+          <p>Con capucha, 24 €.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Gorra</h3>
+          <p>Ajustable, 10 €.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Tienes preguntas? Visítanos de lunes a viernes.</p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Tienda de práctica · Ejemplo de clase</p>
+  </footer>
+</body>
+</html>

@@ -4,6 +4,12 @@
 
 Abre la página y reproduce el fallo. Con **F12 → Elementos**, selecciona el elemento y mira **Estilos** para ver qué reglas se aplican o aparecen tachadas. En **Red**, recarga para comprobar si llegan el CSS y las imágenes. Cambia una cosa cada vez, guarda y verifica en escritorio y móvil.
 
+## Empieza aquí
+
+- **La web se ve como texto sin colorear.** Abre el `index.html`. En el `head`, busca `<link rel="stylesheet" href="…">`. Compara el nombre con el archivo CSS en la carpeta. Por ejemplo, con `href="estilos.css"` y un archivo llamado `estil.css`, cambia el `href` a `estil.css`. Guarda y recarga.
+- **Solo un recuadro está mal.** Busca su etiqueta en el HTML. Si dice `class="tarjeta"`, busca `.tarjeta` en el CSS. Una diferencia de una letra impide que se aplique. Si la clase coincide, haz clic derecho en el recuadro, pulsa **Inspeccionar** y revisa **Estilos**.
+- **En móvil hay desplazamiento horizontal.** Estrecha la ventana y localiza lo que sobresale. Si ves `width: 1000px` en una caja, prueba `width: 100%; max-width: 1000px;`. Si hay varias columnas, aplica una sola en móvil. [Ejemplo explicado](css-explicado.md#responsive)
+
 ## Tabla de diagnóstico
 
 | Síntoma | Qué comprobar | Arreglo habitual |

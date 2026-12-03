@@ -292,4 +292,4 @@ input, textarea { width: 100%; padding: 8px; box-sizing: border-box; }
 }
 ```
 
-El gráfico 3D de Strata usa los scripts locales. Si el enunciado pide ese gráfico, usa el [orden y la estructura indicados por el profesor](https://github.com/optimisme/DAM-LlenguatgeMarques/blob/main/02-Web/09-Exercici-Strata.md).
+El gráfico 3D de Strata usa los scripts locales. Si el enunciado pide ese gráfico, usa el [orden de scripts y la estructura del hero](recetas.md#gráfico-de-strata).

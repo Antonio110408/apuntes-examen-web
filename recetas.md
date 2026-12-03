@@ -51,7 +51,7 @@ En el tema **Dissenys comuns** verás trucos que puedes combinar. Usa una clase 
 | Color y transparencia | `#345678`, `rgb(52 86 120 / .7)` y `hsl(210 40% 40%)`. El valor alfa afecta al color. `opacity` afecta al elemento completo y a sus hijos. |
 | Tamaño | `rem` toma como referencia la raíz, `em` depende del tamaño de letra, `vw` del ancho de ventana y `%` depende de la propiedad y su referencia. |
 | Tipografía | `font-family: "Nombre", sans-serif; font-weight: 600; line-height: 1.5;`. La primera fuente debe estar cargada. |
-| Google Fonts o Material Icons | Copia el enlace que indique el ejemplo en el `head`. Aplica el nombre de la fuente en CSS. En Material Icons, el texto del icono funciona al usar la clase de su fuente. |
+| Google Fonts o Material Icons | El ejemplo del profe usa una fuente remota. Para trabajar sin Wi‑Fi, usa `Arial, sans-serif` para el texto o una fuente local cargada con `@font-face`, como en Strata. Si el icono depende de una fuente remota, usa un archivo local de imagen o escribe su significado como texto. |
 | Limitar la anchura | `width: 100%; max-width: 70rem;`. Añade `min-width: 0;` si un hijo de Flexbox o Grid se resiste a encoger. |
 | Visibilidad | `display: none` quita la caja. `visibility: hidden` conserva su espacio. `opacity: 0` conserva su espacio y puede seguir recibiendo interacciones. |
 | Desbordamiento | `overflow: auto` habilita desplazamiento cuando hace falta. `overflow: hidden` recorta lo que sobresale. |
@@ -61,7 +61,7 @@ En el tema **Dissenys comuns** verás trucos que puedes combinar. Usa una clase 
 | Columnas de texto | `columns: 2; column-gap: 2rem;`. El texto fluye de una columna a la siguiente. |
 | Cursor y foco | Usa `cursor: pointer` en controles clicables y conserva un indicador visible con `:focus-visible`. |
 
-Para ver qué modifica cada propiedad, abre [la chuleta original](material-profe.md#apuntes-y-enunciados) y busca el nombre. Para la distribución de elementos, usa [Posicionamiento](crear.md#posicionamiento) y [Flexbox y Grid](crear.md#flexbox-y-grid).
+Para ver qué modifica cada propiedad, abre [CSS explicado desde cero](css-explicado.md) y busca el nombre. Para la distribución de elementos, usa [Posicionamiento](crear.md#posicionamiento) y [Flexbox y Grid](crear.md#flexbox-y-grid).
 
 ## Formularios y controles
 
@@ -127,7 +127,19 @@ En el ejemplo de scroll del profesor, `view()` enlaza el progreso de la animaci�
 }
 ```
 
-En una transición, `ease`, `linear` y `ease-in-out` cambian el ritmo. En una animación con tiempo, `animation-iteration-count: infinite` repite; `animation-direction: alternate` alterna el sentido. Para Strata, el gráfico del fondo se carga con sus scripts y se coloca en una capa bajo el contenido del hero. [Guía de Strata del profesor](https://github.com/optimisme/DAM-LlenguatgeMarques/blob/main/02-Web/09-Exercici-Strata.md)
+En una transición, `ease`, `linear` y `ease-in-out` cambian el ritmo. En una animación con tiempo, `animation-iteration-count: infinite` repite; `animation-direction: alternate` alterna el sentido. Para Strata, el gráfico del fondo se carga con sus scripts y se coloca en una capa bajo el contenido del hero. [Cómo cargar el gráfico de Strata](#gráfico-de-strata)
+
+## Gráfico de Strata
+
+Para repetir el gráfico del ejercicio necesitas los tres scripts de tu ZIP de Strata. Conserva la carpeta `assets/js` y pon estas etiquetas dentro del `head`, en este orden. `defer` hace que se ejecuten después de leer el HTML.
+
+```html
+<script defer src="assets/js/vendor/three.min.js"></script>
+<script defer src="assets/js/vendor/3d-force-graph.min.js"></script>
+<script defer src="assets/js/hero-graph.js"></script>
+```
+
+Pon el contenido de presentación en `<section class="hero"><div class="container">…</div></section>`. El script crea el canvas dentro de `.hero-graph`. Dale a `.hero` `position: relative` y a `.hero-graph` `position: absolute; inset: 0;`. Usa `position: relative; z-index: 1;` en `.hero > .container` para dejar el texto encima. Dale altura al hero con su contenido y relleno.
 
 ## HTML avanzado
 
@@ -159,4 +171,4 @@ En una transición, `ease`, `linear` y `ease-in-out` cambian el ritmo. En una an
 | Strata | `index.html` para estructura y secciones; `estil.css` para adaptaciones y transiciones; `assets/fonts/fonts.css` para fuentes locales. El gráfico se inicializa en `assets/js/hero-graph.js`. |
 | Trabajo del artista | Revisa la estructura multipágina del enunciado. Reutiliza menú y pie, reparte música, historia, conciertos y contacto, y prueba multimedia, interactividad y móvil. |
 
-[Índice de enunciados y código original](material-profe.md)
+[Índice de enunciados y ejemplos](material-profe.md)
