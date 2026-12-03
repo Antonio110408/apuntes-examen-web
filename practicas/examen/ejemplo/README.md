@@ -7,6 +7,7 @@ Esta carpeta reúne un **examen de práctica reconstruido** a partir de la corre
 1. Abre [el enunciado](enunciado.md) en VS Code y lee solo el RA que vas a practicar.
 2. En **Archivos**, haz doble clic en `index.html` para entrar en las soluciones en el navegador.
 3. En VS Code, abre [la solución explicada](solucion.md) y el archivo HTML o CSS que estés estudiando. **Ctrl + Shift + V** muestra los apuntes con formato.
+4. Si algo falla o no entiendes una regla, busca el problema en [Dudas del examen de ejemplo](dudas.md).
 
 | Parte | Para practicar | Para ver la solución |
 |---|---|---|
