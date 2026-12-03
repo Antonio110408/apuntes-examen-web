@@ -99,6 +99,14 @@ body {
   font-size: .85rem;
 }
 
+.foto {
+  display: block; /* Coloca la imagen en su propia línea. */
+  max-width: 100%; /* Nunca supera el ancho de la caja. */
+  height: auto; /* Mantiene las proporciones. */
+  margin: .75rem auto; /* Centra la foto al repartir el margen lateral. */
+  border-radius: .75rem;
+}
+
 .pie {
   padding: 1rem;
   background-color: #17243b;

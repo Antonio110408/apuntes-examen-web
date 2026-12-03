@@ -1,6 +1,6 @@
 # Tu primera web, paso a paso
 
-[Volver al índice](README.md) · [Qué hace cada cosa en CSS](css-explicado.md) · [Cómo corregir una web](corregir.md)
+[Volver al índice](README.md) · [HTML desde cero](html-explicado.md) · [Qué hace cada cosa en CSS](css-explicado.md) · [Cómo corregir una web](corregir.md)
 
 Vas a crear una tienda pequeña como la de tu ejercicio de posicionamiento. Cuando termines tendrás un menú, un título, un botón, tres recuadros y un footer. Puedes hacer todo con VS Code y el navegador, sin internet.
 
@@ -161,7 +161,7 @@ Añade estas reglas **debajo** del CSS anterior. La clase del HTML y el nombre d
 
 | El enunciado pide… | Mira aquí |
 |---|---|
-| Una foto, una lista o un enlace | [Contenido HTML](crear.md#contenido-html) |
+| Una foto, una lista o un enlace | [Imagen](html-explicado.md#poner-una-imagen) · [Listas](html-explicado.md#títulos-texto-y-listas) · [Enlace](html-explicado.md#poner-un-enlace) |
 | Colores, fondo, tamaño de texto o recuadros | [Texto y color](css-explicado.md#texto-y-color) · [Tamaño y espacio](css-explicado.md#tamaño-y-espacio) |
 | Un menú fijo o una caja en la esquina | [Posición](css-explicado.md#posición) |
 | Una fila, dos columnas o una versión móvil | [Flexbox y Grid](css-explicado.md#flexbox-y-grid) · [Responsive](css-explicado.md#responsive) |

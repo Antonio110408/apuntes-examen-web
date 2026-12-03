@@ -3,9 +3,10 @@
 ## Empieza aquí
 
 1. **[Tu primera web, paso a paso](desde-cero.md).** Crea los archivos, escribe HTML, enlaza el CSS y convierte unos párrafos en una tienda con menú, tarjetas y pie.
-2. **[CSS explicado desde cero](css-explicado.md).** Busca qué hace cada regla y dónde escribirla.
-3. **[Cómo arreglar una web](corregir.md#empieza-aquí).** Empieza por el fallo que ves en pantalla.
-4. **Prueba la web terminada.** Haz doble clic en `practica.html` desde Archivos. Abre `practica.css` en VS Code para leer los comentarios y cambiar los valores.
+2. **[HTML desde cero](html-explicado.md).** Copia el principio de una página y aprende a insertar imágenes, enlaces, listas y otros bloques.
+3. **[CSS explicado desde cero](css-explicado.md).** Busca qué hace cada regla y dónde escribirla.
+4. **[Cómo arreglar una web](corregir.md#empieza-aquí).** Empieza por el fallo que ves en pantalla.
+5. **Prueba la web terminada.** Haz doble clic en `practica.html` desde Archivos. Busca la foto y pulsa **Ver la ficha de la gorra** para probar un enlace entre páginas. Abre `practica.css` en VS Code para leer los comentarios y cambiar los valores.
 
 Todo lo que enlaza este índice está en la carpeta de apuntes. Puedes leerlo y abrir la práctica sin Wi‑Fi.
 
@@ -20,7 +21,10 @@ Todo lo que enlaza este índice está en la carpeta de apuntes. Puedes leerlo y 
 | Quiero… | Dónde mirar |
 |---|---|
 | Empezar una página con cabecera, menú y footer | [Plantilla HTML](crear.md#plantilla-html) |
-| Poner títulos, textos, enlaces, imágenes o listas | [Contenido HTML](crear.md#contenido-html) |
+| Saber qué necesita una web y qué va al principio | [Plantilla explicada](html-explicado.md#plantilla-para-copiar) |
+| Poner una imagen | [Etiqueta img y rutas](html-explicado.md#poner-una-imagen) |
+| Poner un enlace o hacer un menú | [Etiqueta a y ejemplos](html-explicado.md#poner-un-enlace) |
+| Poner títulos, textos o listas | [Contenido HTML](html-explicado.md#títulos-texto-y-listas) |
 | Cambiar el color, la fuente o el fondo | [Selectores y estilos](crear.md#selectores-y-estilos) |
 | Hacer un rectángulo, recuadro o tarjeta | [Recuadros](crear.md#recuadros) |
 | Fijar una cabecera o poner un elemento encima de otro | [Posicionamiento](crear.md#posicionamiento) |
