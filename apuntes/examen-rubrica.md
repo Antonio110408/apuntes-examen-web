@@ -1,6 +1,6 @@
 # Examen de HTML y CSS según la corrección del profe
 
-[Volver al índice](../README.md)
+[Volver al índice](../README.md) · [Abrir el examen de ejemplo resuelto](../practicas/examen/ejemplo/README.md)
 
 Basado en el **informe del examen del 1 de diciembre de 2026 del grupo MIX**. Aquí tienes los criterios que aparecen en la corrección, cómo programarlos y cómo comprobarlos. Los ejemplos adaptan esos criterios con datos de práctica. Si el enunciado te da otros archivos, nombres, textos o requisitos, sigue los que te entregue el profe.
 
@@ -48,7 +48,7 @@ Trabaja sobre el HTML que te dan. Guarda y recarga tras cada arreglo. Usa esta l
 
 ## RA2. Crear webs de deportes
 
-**Dónde ver el resultado.** En Archivos, abre `practicas → rubrica` y haz doble clic en `equip.html`, `fitxes.html` o `individual.html`. Abre `estils.css` en VS Code para ver las reglas comentadas. `fitxes.html` es el nombre de la ficha en este ejemplo. Usa el nombre que pida tu enunciado.
+**Dónde ver el resultado.** En Archivos, abre `practicas → examen → ejemplo` y haz doble clic en `equip.html`, `fitxes.html` o `individual.html`. Abre `estils.css` en VS Code para ver las reglas comentadas. `fitxes.html` es el nombre de la ficha en este ejemplo. Usa el nombre que pida tu enunciado.
 
 | Qué identifica el informe | Cómo hacerlo y probarlo |
 |---|---|
@@ -135,7 +135,7 @@ Prueba a **375 px**, **767 px** y **768 px**. En el inspector del navegador pued
 
 ## RA3. Cuatro capas interactivas
 
-**Dónde probarlo.** Abre `practicas → rubrica → capes.html` en el navegador. Haz clic en cada título y mira el color del título activo y cómo aparece su contenido. Abre `capes.json` y `estils.css` en VS Code para comparar. El patrón de pestañas del profesor está en `02-Web → 14-InteractivitatCSS → exemple-05` en tu copia local de su repositorio.
+**Dónde probarlo.** Abre `practicas → examen → ejemplo → capes.html` en el navegador. Haz clic en cada título y mira el color del título activo y cómo aparece su contenido. Abre `capes.json` y `estils.css` en VS Code para comparar. El patrón de pestañas del profesor está en `02-Web → 14-InteractivitatCSS → exemple-05` en tu copia local de su repositorio.
 
 | Comprobación | Cómo cumplirla |
 |---|---|
