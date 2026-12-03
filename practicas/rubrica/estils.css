@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #edf2f7;
+  color: #17243b;
+  font: 1rem/1.5 Arial, sans-serif;
+}
+
+header, footer {
+  padding: 1rem;
+  background: #17243b;
+  color: white;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+
+nav a {
+  color: inherit;
+}
+
+main {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.targeta, .panel {
+  padding: 1rem;
+  background: white;
+  border: 1px solid #c8d3e2;
+  border-radius: .75rem;
+}
+
+.targeta img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: .5rem;
+}
+
+.targeta h2 {
+  margin-block: .5rem;
+}
+
+/* RA2: el padre organiza las tarjetas de equipo. */
+.equips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.equips .targeta {
+  flex: 0 0 100%; /* Una tarjeta por fila en móvil. */
+  min-width: 0;
+}
+
+/* RA2: cada ficha organiza su propia foto y su propio texto. */
+.fitxes {
+  display: grid;
+  gap: 1rem;
+}
+
+.fitxa {
+  display: flex;
+  flex-direction: column; /* Flexbox sigue activo en móvil. */
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+/* RA2: los deportes individuales cambian de disposición. */
+.individuals {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .equips .targeta {
+    flex-basis: calc((100% - 2rem) / 3); /* Tres tarjetas y dos huecos de 1rem. */
+  }
+
+  .fitxa {
+    flex-direction: row;
+  }
+
+  .individuals {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* RA3: se esconde el círculo, pero el radio conserva el foco del teclado. */
+.radio {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.pestanas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin-bottom: .75rem;
+}
+
+.pestana {
+  display: inline-block;
+  padding: .6rem .8rem;
+  background: white;
+  color: #17243b;
+  border: 1px solid #9aacc2;
+  border-radius: .4rem;
+  cursor: pointer;
+}
+
+.pestana:has(:checked) {
+  background: #174e67; /* Colorea el label que contiene el radio marcado. */
+  color: white;
+}
+
+.pestana:has(:focus-visible) {
+  outline: 2px solid #174e67;
+  outline-offset: 3px;
+}
+
+.capas {
+  --duracion-capa: .35s;
+}
+
+.panel {
+  display: none; /* Las cuatro capas empiezan ocultas por CSS. */
+}
+
+.capas:has(#red:checked) .panel-red,
+.capas:has(#internet:checked) .panel-internet,
+.capas:has(#transporte:checked) .panel-transporte,
+.capas:has(#aplicacion:checked) .panel-aplicacion {
+  display: block;
+  animation: aparecer var(--duracion-capa) ease-out;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .capas {
+    --duracion-capa: 0s;
+  }
+}

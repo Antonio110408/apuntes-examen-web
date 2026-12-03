@@ -1,0 +1,34 @@
+{
+  "equipo": [
+    {
+      "nombre": "Baloncesto",
+      "participantes": "5 por equipo",
+      "descripcion": "El objetivo es encestar el balón.",
+      "imagen": "baloncesto.png"
+    },
+    {
+      "nombre": "Fútbol",
+      "participantes": "11 por equipo",
+      "descripcion": "El objetivo es marcar en la portería rival.",
+      "imagen": "futbol.png"
+    },
+    {
+      "nombre": "Voleibol",
+      "participantes": "6 por equipo",
+      "descripcion": "El balón pasa por encima de una red.",
+      "imagen": "voleibol.png"
+    }
+  ],
+  "individual": [
+    {
+      "nombre": "Natación",
+      "descripcion": "Se compite en una piscina.",
+      "imagen": "natacion.png"
+    },
+    {
+      "nombre": "Atletismo",
+      "descripcion": "Incluye pruebas de carrera, salto y lanzamiento.",
+      "imagen": "atletismo.png"
+    }
+  ]
+}

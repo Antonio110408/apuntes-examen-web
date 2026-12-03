@@ -3,7 +3,11 @@
 ## Tu carpeta de apuntes
 
 - **`apuntes`** contiene las guías de HTML, CSS y corrección.
-- **`practicas`** contiene el ejemplo terminado y el simulacro. Dentro verás `ejemplo`, `simulacro` y `web-completa`.
+- **`practicas`** contiene el ejemplo terminado y el simulacro. Dentro verás `ejemplo`, `simulacro`, `web-completa` y `rubrica`.
+
+## Examen real: criterios y puntos
+
+Abre [qué puntúa el profe y cómo hacerlo](apuntes/examen-rubrica.md). Busca **RA1** para corregir HTML, **RA2** para deportes, tarjetas y Flexbox, o **RA3** para las cuatro capas. Los ejemplos se abren sin Wi‑Fi desde `practicas → rubrica`.
 
 ## Empieza aquí
 

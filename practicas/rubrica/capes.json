@@ -1,0 +1,37 @@
+[
+  {
+    "id": "red",
+    "titulo": "Capa de acceso",
+    "texto": "Conecta el equipo a la red local.",
+    "ejemplos": [
+      "Ethernet",
+      "Wi-Fi"
+    ]
+  },
+  {
+    "id": "internet",
+    "titulo": "Capa de internet",
+    "texto": "Permite dirigir paquetes entre redes.",
+    "ejemplos": [
+      "IP"
+    ]
+  },
+  {
+    "id": "transporte",
+    "titulo": "Capa de transporte",
+    "texto": "Comunica programas a través de la red.",
+    "ejemplos": [
+      "TCP",
+      "UDP"
+    ]
+  },
+  {
+    "id": "aplicacion",
+    "titulo": "Capa de aplicación",
+    "texto": "Define cómo se comunican servicios como la web.",
+    "ejemplos": [
+      "HTTP",
+      "DNS"
+    ]
+  }
+]
