@@ -1,5 +1,11 @@
 # Apuntes para el examen de HTML y CSS
 
+## Ver todo el material web de clase
+
+- [Índice del profesor](material-profe.md) reúne los apuntes, enunciados y archivos de ejemplo del bloque `02-Web`.
+- [Recetas de clase](recetas.md) amplía la guía con diseños, CSS avanzado, formularios, interactividad y HTML avanzado.
+- [Crear](crear.md) y [corregir](corregir.md) son la consulta rápida para el examen.
+
 ## Índice rápido
 
 | Quiero… | Dónde mirar |
@@ -26,3 +32,9 @@ Para cada web nueva, lee primero el enunciado y marca las partes que pide. Empie
 - Strata, `DAM1M04_Exercici004`. ZIP de clase con `index.html`, `estil.css`, fuentes locales y los scripts del gráfico.
 
 Los fragmentos son versiones reducidas o corregidas para poder reutilizarlas. Abre la carpeta desde **Archivo → Abrir carpeta** en VS Code. El índice también funciona directamente en GitHub.
+
+## Escribir tus apuntes en Visual Studio Code
+
+Los archivos `.md` son documentos de texto editables, igual que los apuntes del profe. Abre cualquiera desde el explorador del editor, escribe y guarda con **Ctrl + S**. Usa `##` para crear un apartado. Para pegar código, pon tres acentos graves seguidos de `html` o `css` en la primera línea y otros tres acentos graves en la última. Con **Ctrl + Shift + V** puedes alternar a una vista con formato.
+
+Para editar otros apartados sin mover este índice, crea un archivo `mis-apuntes.md` y añade aquí un enlace con `[Mis apuntes](mis-apuntes.md)`.
