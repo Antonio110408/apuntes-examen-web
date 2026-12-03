@@ -10,6 +10,10 @@
 
 Todo lo que enlaza este índice está en la carpeta de apuntes. Puedes leerlo y abrir la práctica sin Wi‑Fi.
 
+## Practicar como en el examen
+
+Abre el [simulacro de cuatro tareas](simulacro.md). Empieza por [crear una tienda siguiendo el enunciado](simulacro-guiado.md). Después crea una segunda web por tu cuenta y arregla las dos páginas con fallos. Las soluciones están en otro archivo para que puedas probar primero.
+
 ## Más material de clase
 
 - [Índice del profesor](material-profe.md) identifica los temas, enunciados y 54 ejemplos del bloque `02-Web`. La guía y las recetas explican las técnicas con código para practicar.

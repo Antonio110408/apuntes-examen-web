@@ -170,7 +170,11 @@ Añade estas reglas **debajo** del CSS anterior. La clase del HTML y el nombre d
 
 Para comparar con una solución terminada, abre `practica.html` en el navegador y `practica.css` en VS Code. El CSS está comentado. La práctica usa su propia hoja `practica.css`. En el ejercicio que acabas de hacer, el nombre es `estilos.css`.
 
-## Cuatro prácticas para el examen
+## Practica con un enunciado
+
+Cuando acabes esta primera web, sigue [la tienda guiada](simulacro-guiado.md). Verás cómo pasar de lo que pide el enunciado a los archivos, al código y a las comprobaciones. Luego prueba [las cuatro tareas del simulacro](simulacro.md).
+
+## Pruebas cortas para repasar
 
 1. **Crear una tienda.** Haz una cabecera, un título, dos productos y un footer. En móvil debe haber una tarjeta por fila. Pista: usa los pasos 4 y 5.
 2. **Crear un currículum.** Haz `index.html` y `estudis.html`, enlázalos desde ambos menús y usa la misma hoja CSS. Añade una lista de estudios y un botón que cambie de color con `:hover`.
